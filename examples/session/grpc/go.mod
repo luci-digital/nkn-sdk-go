@@ -1,6 +1,6 @@
 module github.com/nknorg/nkn-sdk-go/examples/session/grpc
 
-go 1.20
+go 1.24.0
 
 require (
 	github.com/nknorg/nkn-sdk-go v1.4.9-0.20240928082338-f3269afbe3d9
@@ -38,11 +38,11 @@ require (
 	github.com/pion/turn/v4 v4.0.0 // indirect
 	github.com/pion/webrtc/v4 v4.0.0-beta.30 // indirect
 	github.com/wlynxg/anet v0.0.4 // indirect
-	golang.org/x/crypto v0.27.0 // indirect
+	golang.org/x/crypto v0.45.0 // indirect
 	golang.org/x/mobile v0.0.0-20240909163608-642950227fb3 // indirect
-	golang.org/x/net v0.29.0 // indirect
-	golang.org/x/sys v0.25.0 // indirect
-	golang.org/x/text v0.18.0 // indirect
+	golang.org/x/net v0.47.0 // indirect
+	golang.org/x/sys v0.38.0 // indirect
+	golang.org/x/text v0.31.0 // indirect
 	golang.org/x/time v0.6.0 // indirect
 	google.golang.org/genproto v0.0.0-20230110181048-76db0878b65f // indirect
 )
