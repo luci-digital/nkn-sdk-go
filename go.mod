@@ -1,6 +1,6 @@
 module github.com/nknorg/nkn-sdk-go
 
-go 1.20
+go 1.24.0
 
 require (
 	github.com/gorilla/websocket v1.5.3
@@ -11,7 +11,7 @@ require (
 	github.com/nknorg/nkngomobile v0.0.0-20220615081414-671ad1afdfa9
 	github.com/patrickmn/go-cache v2.1.0+incompatible
 	github.com/stretchr/testify v1.9.0
-	golang.org/x/crypto v0.27.0
+	golang.org/x/crypto v0.45.0
 	golang.org/x/mobile v0.0.0-20240905004112-7c4916698cc9
 	google.golang.org/protobuf v1.34.2
 )
@@ -41,8 +41,8 @@ require (
 	github.com/pion/webrtc/v4 v4.0.0-beta.30 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/wlynxg/anet v0.0.4 // indirect
-	golang.org/x/net v0.29.0 // indirect
-	golang.org/x/sys v0.25.0 // indirect
+	golang.org/x/net v0.47.0 // indirect
+	golang.org/x/sys v0.38.0 // indirect
 	golang.org/x/time v0.6.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
